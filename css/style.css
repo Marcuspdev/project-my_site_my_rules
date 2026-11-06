@@ -87,7 +87,7 @@ a:hover {
 .texto_sobre_nos {
     font-size: 14px;
     line-height: 20px;
-    width: 700px;
+    max-width: 700px; /* Editado*/
 }
 
 .informacoes_principais {
