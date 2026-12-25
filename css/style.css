@@ -219,10 +219,14 @@ a:hover {
 
 /* TRAILER */
 
-.video-trailer {
+section#video-trailer {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+video {
+    max-width: 100%;
 }
 
 @media (max-width: 1200px) {
