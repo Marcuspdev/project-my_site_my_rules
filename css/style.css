@@ -18,6 +18,7 @@ body {
     background-color: #071212;
     font-family: Arial, Helvetica, sans-serif;
     color: white;
+    margin: 0px;
 }
 
 header {
@@ -59,13 +60,16 @@ a:hover {
     color: #baffff;
 }
 
-#perfil-andrew {
-    height: 400px;
+main {
+    margin: auto;
+}
 
+#perfil-andrew {
+    max-width: 400px;
 }
 
 #perfil-marcus {
-    height: 429px;
+    max-width: 400px;
 }
 
 #inicio {
@@ -186,4 +190,8 @@ a:hover {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+@media (max-width: 1200px) {
+    
 }
