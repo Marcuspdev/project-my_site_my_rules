@@ -1,15 +1,11 @@
 @charset "UTF-8";
 
-/*
- Faz com que ao clicar no href(link do menu, por exemplo, a página role suavemente até lá.
- */ 
+/* Faz com que ao clicar no href(link do menu, por exemplo, a página role suavemente até lá. */ 
 html {
     scroll-behavior: smooth;
 }
 
-/* 
-Garante que, ao rolar o usuário pro lugar determinado, o título não bugue e fique escondido, sempre acompanhando na tela.
-*/
+/* Garante que, ao rolar o usuário pro lugar determinado, o título não bugue e fique escondido, sempre acompanhando na tela. */
 section[id] {
     scroll-margin-top: 80px;
 }
@@ -18,7 +14,14 @@ body {
     background-color: #071212;
     font-family: Arial, Helvetica, sans-serif;
     color: white;
+    margin: 0px;
 }
+
+main {
+    margin: auto;
+}
+
+/* MENU */
 
 header {
     display: flex;
@@ -46,6 +49,40 @@ header a {
     padding-left: 5px;
 }
 
+/* INÍCIO */
+
+.inicio_sobre_nos {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    margin: auto;
+}
+
+.inicio_sobre_nos > h1,
+.inicio_sobre_nos > h2,
+.inicio_sobre_nos > h3,
+.inicio_sobre_nos > p,
+.informacoes_principais {
+    grid-column: 1;
+}
+
+.texto_sobre_nos {
+    font-size: 14px;
+    line-height: 20px;
+    max-width: 100%;
+}
+
+.area-img {
+    grid-column: 2;
+    grid-row: 3/7;
+    height: 400px;
+    width: 400px;
+    margin: auto;
+}
+
+.informacoes_principais {
+    grid-row: 6;
+}
+
 h1 {
     color: cyan;
 }
@@ -60,12 +97,11 @@ a:hover {
 }
 
 #perfil-andrew {
-    height: 400px;
-
+    max-width: 400px;
 }
 
 #perfil-marcus {
-    height: 429px;
+    max-width: 400px;
 }
 
 #inicio {
@@ -75,19 +111,11 @@ a:hover {
 }
 
 .inicio_sobre_nos {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    display: grid;
     line-height: 10px;
     padding-top: 30px;
     padding-left: 75px;
     padding-right: 75px;
-}
-
-.texto_sobre_nos {
-    font-size: 14px;
-    line-height: 20px;
-    max-width: 700px; /* Editado*/
 }
 
 .informacoes_principais {
@@ -95,6 +123,10 @@ a:hover {
     display: flex;
     justify-content: space-between;
     gap: 20px;
+}
+
+#inicio-marcus .informacoes_principais {
+    margin-top: 115px;
 }
 
 .card-informacao {
