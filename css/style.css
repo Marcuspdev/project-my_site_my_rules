@@ -77,8 +77,12 @@ header a {
     grid-column: 2;
     grid-row: 3/7;
     height: 400px;
-    width: 400px;
+    max-width: 400px;
     margin: auto;
+}
+
+.area-img > img {
+    max-width: 100%;
 }
 
 h1 {
@@ -92,14 +96,6 @@ a {
 
 a:hover {
     color: #baffff;
-}
-
-#perfil-andrew {
-    max-width: 400px;
-}
-
-#perfil-marcus {
-    max-width: 400px;
 }
 
 #inicio {
@@ -239,7 +235,7 @@ video {
     .area-img {
         grid-column: 1;
         grid-row: 3;
-        width: 100%;
+        max-width: 100%;
         margin-bottom: 15px;
     }
 
