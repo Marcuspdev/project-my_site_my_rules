@@ -239,6 +239,26 @@ Detalhe de segurança de dados
 }
 
 @media (max-width: 550px) {
+    main {
+        padding: 0 10px;
+    }
+
+    .container {
+        width: 300px;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+
+    .lembrar-login {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
     header button {
         display: block;
         margin-right: 15px;
