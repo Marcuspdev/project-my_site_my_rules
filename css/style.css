@@ -57,6 +57,10 @@ nav {
     gap: 5px;
 }
 
+header button {
+    display: none;
+}
+
 /* INÍCIO */
 
 .inicio_sobre_nos {
@@ -84,7 +88,6 @@ nav {
     grid-row: 3/7;
     height: 400px;
     max-width: 400px;
-    margin: auto;
 }
 
 .area-img > img {
@@ -164,7 +167,7 @@ a:hover {
 .cards_de_musica {
     display: flex;
     justify-content: center;
-    gap: 110px;
+    gap: 50px;
     flex-wrap: wrap;
 }
 
@@ -180,7 +183,7 @@ a:hover {
 .card_de_musica img {
     width: 150px;
     height: 150px;
-    border-radius: 10px;
+    border-radius: 10px 10px 0px 0px;
 }
 
 .card_de_musica:hover {
@@ -198,8 +201,12 @@ a:hover {
 .card-visao_do_futuro {
     border: 2px solid #008b8b;
     border-radius: 10px;
-    padding: 30px;
+    padding: 25px;
     max-width: 670px;
+}
+
+.card-visao_do_futuro p {
+    margin: 0px;
 }
 
 /* HOBBIES */
@@ -241,12 +248,39 @@ video {
     .area-img {
         grid-column: 1;
         grid-row: 3;
-        max-width: 100%;
         margin-bottom: 15px;
     }
 
     .informacoes_principais,
     #inicio-marcus .informacoes_principais {
         margin-top: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    header button {
+        display: block;
+        margin-right: 15px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    header button img {
+        display: block;
+        width: 32px;
+        height: 32px;
+    }
+
+    header nav {
+        position: fixed;
+        top: 60px;
+        right: 25px;
+        display: grid;
+        gap: 10px;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 3px 1px #008b8b;
+        background-color: #071212;
     }
 }

@@ -14,6 +14,9 @@
         <div id="logo">
             <h1>AR</h1><h3>&amp</h3><h1>MP</h1>
         </div>
+        <button onclick="menu()">
+            <img src="imagens/menu.svg" alt="Menu">
+        </button>
         <nav>
             <a href="#inicio">Início</a>
             <a href="#inicio-andrew">Andrew</a>
@@ -126,7 +129,7 @@
                 </h2>
                 <div class="card-visao_do_futuro">
                     <p>
-                        Seguir carreira em no mundo do Design, atuando em projetos e em grandes atuações. Ser diferente, criar a minha própria identidade visual e ser reconhecido. Quebrar padrões.
+                        Seguir carreira no mundo do Design, atuando em projetos e em grandes atuações. Ser diferente, criar a minha própria identidade visual e ser reconhecido. Quebrar padrões.
                     </p>
                 </div>
             </article>
@@ -273,5 +276,17 @@
             <video src="video/trailerspider.mp4" controls></video>
         </section>
     </main>
+
+    <script>
+        const nav = document.querySelector('nav')
+
+        function menu() {
+            if (nav.style.display == 'none') {
+                nav.style.display = 'grid'
+            } else {
+                nav.style.display = 'none'
+            }
+        }
+    </script>
 </body>
 </html>

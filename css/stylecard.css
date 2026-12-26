@@ -48,6 +48,16 @@ header a {
     padding-left: 5px;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+header button {
+    display: none;
+}
+
 h1 {
     color: cyan;
 }
@@ -60,8 +70,6 @@ a {
 a:hover {
     color: #baffff;
 }
-
-
 
 table {
     backdrop-filter: blur(10px);
@@ -117,4 +125,32 @@ img {
     height: 100%;
     background-color: yellow;
     border-radius: 10px;
+}
+
+@media (max-width: 550px) {
+    header button {
+        display: block;
+        margin-right: 15px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    header button img {
+        display: block;
+        width: 32px;
+        height: 32px;
+    }
+
+    header nav {
+        position: fixed;
+        top: 60px;
+        right: 25px;
+        display: grid;
+        gap: 10px;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 3px 1px #008b8b;
+        background-color: #071212;
+    }
 }
