@@ -12,8 +12,10 @@ body {
     font-family: "Pixelify Sans", sans-serif;
     display: flex;
     flex-direction: column;
-    background: url(../imagens/backgroundcard.png);
+    background: black url(../imagens/backgroundcard.png);
 }
+
+/* MENU */
 
 header {
     display: flex;
@@ -57,6 +59,8 @@ nav {
 header button {
     display: none;
 }
+
+/* TABELAS */
 
 h1 {
     color: cyan;
