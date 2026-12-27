@@ -8,7 +8,6 @@ html {
 /* Garante que, ao rolar o usuário pro lugar determinado, o título não bugue e fique escondido, sempre acompanhando na tela. */
 section[id] {
     scroll-margin-top: 80px;
-    
     padding: 0px 40px;
 }
 
@@ -86,7 +85,6 @@ header button {
 .area-img {
     grid-column: 2;
     grid-row: 3/7;
-    height: 400px;
     max-width: 400px;
 }
 
