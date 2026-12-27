@@ -21,6 +21,7 @@
 - [Melhorias](#-melhorias)
 - [Estrutura](#-estrutura)
 - [Como executar](#-como-executar)
+- [Licença](#-licença)
 - [Autores](#-autores)
 
 ## 📖 Sobre
@@ -62,6 +63,10 @@ git clone https://github.com/Marcuspdev/project-my_site_my_rules.git
 ```
 
 Depois, abra o arquivo `index.html` no navegador.
+
+## 📄 Licença
+
+Este projeto está sob a licença descrita no arquivo [LICENSE](LICENSE).
 
 ## 👥 Autores
 
