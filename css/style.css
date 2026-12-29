@@ -8,6 +8,8 @@ html {
 /* Garante que, ao rolar o usuário pro lugar determinado, o título não bugue e fique escondido, sempre acompanhando na tela. */
 section[id] {
     scroll-margin-top: 80px;
+    max-width: 1240px;
+    margin: auto;
 }
 
 section {
@@ -21,10 +23,6 @@ body {
     margin: 0px;
 }
 
-main {
-    margin: auto;
-}
-
 /* MENU */
 
 header {
@@ -35,6 +33,7 @@ header {
     border-bottom: 4px solid #000;
     position: sticky;
     top: 0;
+    padding: 0px 15px;
 }
 
 #logo {
@@ -68,7 +67,6 @@ header button {
 .inicio_sobre_nos {
     display: grid;
     grid-template-columns: 2fr 1fr;
-    margin: auto;
     padding-left: 40px;
     line-height: 10px;
     padding-top: 30px;
@@ -84,7 +82,7 @@ header button {
 
 .texto_sobre_nos {
     font-size: 14px;
-    line-height: 20px;
+    line-height: 21px;
     max-width: 100%;
 }
 
@@ -116,7 +114,6 @@ a:hover {
 }
 
 .informacoes_principais {
-    margin-top: 40px;
     display: flex;
     justify-content: space-between;
     gap: 20px;
